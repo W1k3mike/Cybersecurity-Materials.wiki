@@ -1,5 +1,4 @@
 Introduction to Linux, SQL, and Python
-Interactive Transcript - Enable basic transcript mode by pressing the escape key
 
 
 Security Analysts use programming languages and operating systems to accomplish essential tasks.
